@@ -16,7 +16,7 @@ function renderReports(main){
     const cur = list[0].currency || 'USD';
     return `<div class="card" style="overflow-x:auto; margin-bottom:16px; padding:14px 18px;">
       <h3>${esc(title)} (${esc(cur)})</h3>
-      <table style="width:100%;"><thead><tr><th>${esc(title.replace('By ',''))}</th><th>Bookings</th><th>Covers</th><th>Function</th><th>Accommodation</th><th>Total</th></tr></thead>
+      <table class="report-table"><thead><tr><th>${esc(title.replace('By ',''))}</th><th>Bookings</th><th>Covers</th><th>Function</th><th>Accommodation</th><th>Total</th></tr></thead>
       <tbody>${Object.keys(groups).sort().map(k=>{ const g=groups[k];
         return `<tr><td>${esc(k)}</td><td>${g.n}</td><td>${g.covers}</td><td>${money(g.func,cur)}</td><td>${money(g.acc,cur)}</td><td><b>${money(g.func+g.acc,cur)}</b></td></tr>`;
       }).join('')}</tbody></table></div>`;
