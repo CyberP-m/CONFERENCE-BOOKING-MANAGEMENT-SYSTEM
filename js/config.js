@@ -42,6 +42,7 @@ const NAV_ITEMS = [
   {id:'archive', label:'Archive', ic:'&#9851;'},
   {id:'activity', label:'Activity log', ic:'&#9998;'},
   {id:'summary', label:'Weekly summary', ic:'&#8981;'},
+  {id:'reports', label:'Reports', ic:'&#9636;'},
   {id:'settings', label:'Settings', ic:'&#9881;'},
 ];
 

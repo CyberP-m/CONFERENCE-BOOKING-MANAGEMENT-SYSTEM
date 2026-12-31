@@ -13,6 +13,7 @@ function render(){
   else if(state.view==='archive') renderArchive(main);
   else if(state.view==='activity') renderActivity(main);
   else if(state.view==='summary') renderSummary(main);
+  else if(state.view==='reports') renderReports(main);
   else if(state.view==='settings') renderSettings(main);
 }
 function renderNav(){
